@@ -13,6 +13,7 @@ dependencies = []
 [project.optional-dependencies]
 chem = ["rdkit"]
 aizynth = ["aizynthfinder"]
+data = ["pandas", "openpyxl"]
 dev = ["pytest"]
 
 [project.scripts]
