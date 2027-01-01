@@ -1,0 +1,36 @@
+LabRoute test results
+Tag: v0.0.2
+Commit: 61d035b8ed257bfc04fe6710634bea05b89749c3
+Date: Sun Nov 22 14:29:43 EST 2026
+Python: Python 3.14.10
+Working tree: 1 uncommitted changes
+
+============================= test session starts ==============================
+platform darwin -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /Users/sai/Downloads/labroute/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/sai/Downloads/labroute
+configfile: pyproject.toml
+testpaths: tests
+collecting ... collected 19 items
+
+tests/test_core.py::test_feasible_when_stock_sufficient PASSED           [  5%]
+tests/test_core.py::test_reagent_shortfall_reported PASSED               [ 10%]
+tests/test_core.py::test_equipment_temperature_and_features PASSED       [ 15%]
+tests/test_core.py::test_intermediates_not_required_from_stock PASSED    [ 21%]
+tests/test_core.py::test_outcome_store_roundtrip PASSED                  [ 26%]
+tests/test_core.py::test_estimator_uses_failures_and_flags_unknown PASSED [ 31%]
+tests/test_core.py::test_local_outcomes_outweigh_public PASSED           [ 36%]
+tests/test_core.py::test_infeasible_routes_rank_last_even_if_likely_to_succeed PASSED [ 42%]
+tests/test_core.py::test_limited_evidence_is_flagged PASSED              [ 47%]
+tests/test_core.py::test_baseline_ignores_reliability PASSED             [ 52%]
+tests/test_core.py::test_aizynth_tree_conversion PASSED                  [ 57%]
+tests/test_core.py::test_calibration_metrics PASSED                      [ 63%]
+tests/test_core.py::test_top_k_success_ratio PASSED                      [ 68%]
+tests/test_core.py::test_cli_rank_and_log PASSED                         [ 73%]
+tests/test_quality.py::test_yield_status PASSED                          [ 78%]
+tests/test_quality.py::test_public_needs_valid_yield_lab_may_omit PASSED [ 84%]
+tests/test_quality.py::test_randomization_control_detects_signal PASSED  [ 89%]
+tests/test_quality.py::test_randomization_control_no_signal PASSED       [ 94%]
+tests/test_quality.py::test_check_data_cli PASSED                        [100%]
+
+============================== 19 passed in 0.07s ==============================
